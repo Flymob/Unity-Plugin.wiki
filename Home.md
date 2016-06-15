@@ -59,3 +59,11 @@ If your package name is com.package.name, your manifest should look something li
 ```
 
 * You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
+
+## Interstitial
+* The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
+To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
+Declare a FlyMobInterstitial instance variable:
+```java
+FlyMobInterstitial flyMobInterstitial;
+```
