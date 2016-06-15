@@ -67,3 +67,5 @@ Declare a FlyMobInterstitial instance variable:
 ```java
 FlyMobInterstitial flyMobInterstitial;
 ```
+
+* In your Start method instantiate the FlyMobInterstitial:
