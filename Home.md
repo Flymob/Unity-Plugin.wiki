@@ -3,11 +3,14 @@
     * [Integration](#Integration)
 * [Interstitial](#Interstitial)
 
-# Getting started
-## Requirements and Dependencies
+Getting started
+=====
+Requirements and Dependencies
+-----------------------
 * Unity 4.0.0 and up;
 
-## Integration
+Integration
+-----------------------
 * Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity).
 * Android
 
