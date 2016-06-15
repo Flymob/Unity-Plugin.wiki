@@ -1,7 +1,7 @@
 * [Getting started](#Getting started)
     * [Requirements and Dependencies](#Requirements and Dependencies)
-    * [Integration](#Integration)
-* [Interstitial](#Interstitial)
+    * [Integration](https://github.com/Flymob/Unity-Plugin/wiki#integration)
+* [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
 
 Getting started
 =====
