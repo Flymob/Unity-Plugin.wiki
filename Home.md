@@ -71,3 +71,49 @@ FlyMobInterstitial flyMobInterstitial;
 ```java
 flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*605778 for example*/);
 ```
+* Add listener to your FlyMobInterstitial (you can add more than one listener if it is necessary):
+```java
+public class FlyMobMenu : MonoBehaviour, IFlyMobInterstitialListener{
+    public int zoneId = 605778;
+    private FlyMobInterstitial flyMobInterstitial;
+ 
+    // Use this for initialization
+    void Start(){
+        flyMobInterstitial = new FlyMobInterstitial (zoneId);
+        flyMobInterstitial.AddListener (this);
+    }
+ 
+    public void Loaded(FlyMobInterstitial interstitial){
+        Debug.Log ("Loaded");
+    }
+ 
+    public void Failed(FlyMobInterstitial interstitial){
+        Debug.Log ("Failed");
+    }
+ 
+    public void Shown(FlyMobInterstitial interstitial){
+        Debug.Log ("Shown");
+    }
+ 
+    public void Clicked(FlyMobInterstitial interstitial){
+        Debug.Log ("Clicked");
+    }
+ 
+    public void Closed(FlyMobInterstitial interstitial){
+        Debug.Log ("Closed");
+    }
+ 
+    public void Expired(FlyMobInterstitial interstitial){
+        Debug.Log ("Expired");
+    }
+}
+```
+* Now you can display your ad.
+Use load() to load add. And show() for showing it.
+You should follow the following steps:
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive Expired event in your listener.
+* You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
+* Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
+* You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
+
+See our **FlyMobTestScene**. 
