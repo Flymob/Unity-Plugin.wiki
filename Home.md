@@ -67,5 +67,7 @@ Declare a FlyMobInterstitial instance variable:
 ```java
 FlyMobInterstitial flyMobInterstitial;
 ```
-
 * In your Start method instantiate the FlyMobInterstitial:
+```java
+flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*605778 for example*/);
+```
