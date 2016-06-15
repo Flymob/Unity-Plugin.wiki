@@ -57,4 +57,5 @@ If your package name is com.package.name, your manifest should look something li
     </application>
 </manifest>
 ```
+
 3. You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
