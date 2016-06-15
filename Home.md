@@ -9,6 +9,7 @@
 Upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
 
 If your package name is com.package.name, your manifest should look something like this:
+
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:tools="http://schemas.android.com/tools"
             package="com.flymob.sdk"
