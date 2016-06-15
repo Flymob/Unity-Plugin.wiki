@@ -4,4 +4,5 @@
 
 ## Integration
 1. Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity)
-2. For Android: upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
+2. Android.
+Upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
