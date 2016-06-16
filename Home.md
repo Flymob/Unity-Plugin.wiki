@@ -70,7 +70,6 @@ If your package name is com.package.name, your manifest should look something li
     </application>
 </manifest>
 ```
-
 Interstitial
 =====
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
