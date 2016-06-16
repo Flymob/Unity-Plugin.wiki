@@ -11,10 +11,10 @@ Requirements and Dependencies
 
 Integration
 -----------------------
-1.Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity).
+Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity).
 
-2.Android
-
+Android
+-----------------------
 Upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
 
 ![screen shot 2016-06-02 at 15 23 37-2](https://cloud.githubusercontent.com/assets/6950591/16110660/e31153b4-33bf-11e6-8d19-181655222fe4.png)
