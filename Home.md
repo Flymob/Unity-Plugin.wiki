@@ -14,6 +14,8 @@ Integration
 -----------------------
 Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity).
 
+You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
+
 ### Android
 Upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
 
@@ -68,8 +70,6 @@ If your package name is com.package.name, your manifest should look something li
     </application>
 </manifest>
 ```
-
-3.You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
 
 Interstitial
 =====
