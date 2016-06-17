@@ -21,9 +21,8 @@ Before building apk, you should update plugin AndroidManifest.xml by your **bund
 
 ![screen shot 2016-06-17 at 13 01 54](https://cloud.githubusercontent.com/assets/6950591/16147908/47e7f888-3497-11e6-8144-723c66934ea4.png)
 
-***
 Normally, this is all you need to do.
-
+***
 You can check, if all is ok:
 
 For example: if your package name is  **com.flymob.sample.unity**, plugin manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) should look something like this:
