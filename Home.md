@@ -19,7 +19,7 @@ You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creati
 ### Android
 Before building apk, you should update plugin AndroidManifest.xml by your **bundle**, just click  'Tools/FlyMob/Update bundle for Android', follow the instructions:
 
-![screen shot 2016-06-17 at 13 01 54](https://cloud.githubusercontent.com/assets/6950591/16147908/47e7f888-3497-11e6-8144-723c66934ea4.png)
+![screen shot 2016-06-17 at 13 29 29](https://cloud.githubusercontent.com/assets/6950591/16148019/fab1e9c4-3497-11e6-87fc-3f82a06bc029.png)
 
 Normally, this is all you need to do.
 ***
