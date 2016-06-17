@@ -25,7 +25,7 @@ Normally, this is all you need to do.
 ***
 You can check, if all is ok:
 
-For example: if your package name is  **com.flymob.sample.unity**, plugin manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) should look something like this:
+For example: if your package name is  **com.flymob.sample.unity**, plugin AndroidManifest.xml (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) should look something like this:
 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
