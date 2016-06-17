@@ -17,11 +17,17 @@ Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_vers
 You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
 
 ### Android
-Upgrade Android Manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) by your package name (replace  **${applicationId}** by your package name):
+Before building apk, you should update plugin AndroidManifest.xml by your **bundle**, just click  'Tools/FlyMob/Update bundle for Android', follow the instructions:
 
-![screen shot 2016-06-02 at 15 23 37-2](https://cloud.githubusercontent.com/assets/6950591/16110660/e31153b4-33bf-11e6-8d19-181655222fe4.png)
+![screen shot 2016-06-17 at 13 01 54](https://cloud.githubusercontent.com/assets/6950591/16147908/47e7f888-3497-11e6-8144-723c66934ea4.png)
 
-If your package name is com.package.name, your manifest should look something like this:
+***
+Normally, this is all you need to do.
+
+You can check, if all is ok:
+
+For example: if your package name is  **com.flymob.sample.unity**, plugin manifest (Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml) should look something like this:
+
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -47,10 +53,10 @@ If your package name is com.package.name, your manifest should look something li
         android:required="false" />
  
     <permission
-        android:name="com.package.name.flymob.sdk.broadcast"
+        android:name="com.flymob.sample.unity.flymob.sdk.broadcast"
         android:label="FlyMob sdk permission"
         android:protectionLevel="signature" />
-    <uses-permission android:name="com.package.name.flymob.sdk.broadcast" />
+    <uses-permission android:name="com.flymob.sample.unity.flymob.sdk.broadcast" />
  
     <application>
         <activity
@@ -70,6 +76,8 @@ If your package name is com.package.name, your manifest should look something li
     </application>
 </manifest>
 ```
+**For reference:** editor script copies all from 'Assets/Plugins/Android/FlyMobSdk/AndroidManifestTemplate.xml' to 'Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml', replaces **${applicationId}** by your bundle.
+
 Interstitial
 =====
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
