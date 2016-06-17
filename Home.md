@@ -14,7 +14,7 @@ Integration
 -----------------------
 Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_version.unitypackage when your project is opened in Unity).
 
-You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
+You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device (android).
 
 ### Android
 Before building apk, you should update plugin AndroidManifest.xml by your **bundle**, just click  'Tools/FlyMob/Update bundle for Android', follow the instructions:
