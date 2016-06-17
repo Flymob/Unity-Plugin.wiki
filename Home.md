@@ -128,7 +128,7 @@ public class FlyMobMenu : MonoBehaviour, IFlyMobInterstitialListener{
 }
 ```
 4.Now you can display your ad.
-Use load() to load add. And show() for showing it.
+Use **load()** to load add. And **show()** for showing it.
 You should follow the following steps:
 * When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive Expired event in your listener.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
