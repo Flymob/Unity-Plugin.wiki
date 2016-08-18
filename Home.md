@@ -29,34 +29,37 @@ For example: if your package name is  **com.flymob.sample.unity**, plugin Androi
 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-        package="com.flymob.sdk"
-        android:versionCode="132"
-        android:versionName="1.3.2" >
- 
+	xmlns:tools="http://schemas.android.com/tools"
+	    package="com.flymob.sdk"
+	    android:versionCode="147"
+	    android:versionName="1.4.7" > 
+
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
- 
+
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
- 
+
     <!--for MRAID store picture-->
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <!--for MRAID store picture end-->
- 
+
     <uses-feature
         android:name="android.hardware.location"
         android:required="false" />
     <uses-feature
         android:name="android.hardware.location.gps"
         android:required="false" />
- 
+
+    <!--override facebook min sdk version 11 to our min sdk version-->
+    <uses-sdk tools:overrideLibrary="com.facebook.ads" />
+
     <permission
         android:name="com.flymob.sample.unity.flymob.sdk.broadcast"
         android:label="FlyMob sdk permission"
         android:protectionLevel="signature" />
     <uses-permission android:name="com.flymob.sample.unity.flymob.sdk.broadcast" />
- 
+
     <application>
         <activity
             android:name="com.flymob.sdk.common.ads.interstitial.activity.FlyMobActivity"
@@ -72,6 +75,33 @@ For example: if your package name is  **com.flymob.sample.unity**, plugin Androi
         <meta-data
             android:name="com.google.android.gms.version"
             android:value="7095000" />
+
+        <!--AdMob-->
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />
+        <!--AdMob end-->
+
+        <!--MoPub-->
+        <activity
+            android:name="com.mopub.mobileads.MoPubActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.common.MoPubBrowser"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <!--MoPub end-->
+
+        <!--Facebook-->
+        <activity android:name="com.facebook.ads.InterstitialAdActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+        <!--Facebook end-->
     </application>
 </manifest>
 ```
