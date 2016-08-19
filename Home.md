@@ -116,9 +116,9 @@ WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture funct
 ***
 Log error: **The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.**
 
-This is play services 7095000 bug. We use this version to support as many devices as possible. This version supports Android Advertising ID. Not using Android Advertising ID may result your submission to the Play Store being rejected. We don't recommend to use lower version.
-
 <i>You can safely ignore this message. Your app will still fetch and serve banner ads.</i>
+
+This is play services 7095000 bug. We use this version to support as many devices as possible. This version supports Android Advertising ID. Not using Android Advertising ID may result your submission to the Play Store being rejected. We don't recommend to use lower version.
 
 Anyway you can use other version, download and replace google-play-services.jar (don't forget to update com.google.android.gms.version in AndroidManifestTemplate.xml).
 ***
