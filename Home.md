@@ -107,6 +107,10 @@ For example: if your package name is  **com.flymob.sample.unity**, plugin Androi
 ```
 **For reference:** editor script copies all from 'Assets/Plugins/Android/FlyMobSdk/AndroidManifestTemplate.xml' to 'Assets/Plugins/Android/FlyMobSdk/AndroidManifest.xml', replaces **${applicationId}** by your bundle.
 
+**Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting (not required).
+WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture function (not required).
+**You can edit Assets/Plugins/Android/FlyMobSdk/AndroidManifestTemplate.xml and remove these permissions.**
+
 Interstitial
 =====
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
