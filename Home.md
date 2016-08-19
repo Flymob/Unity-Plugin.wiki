@@ -113,6 +113,12 @@ WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture funct
 
 **You can edit Assets/Plugins/Android/FlyMobSdk/AndroidManifestTemplate.xml and remove these permissions.**
 
+***
+Log error: The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.
+
+You can safely ignore this message. You can safely ignore this message. Your app will still fetch and serve banner ads.
+***
+
 Interstitial
 =====
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
