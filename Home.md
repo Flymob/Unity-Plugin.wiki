@@ -2,6 +2,7 @@
     * [Requirements and Dependencies](https://github.com/Flymob/Unity-Plugin/wiki#requirements-and-dependencies)
     * [Integration](https://github.com/Flymob/Unity-Plugin/wiki#integration)
        * [Android](https://github.com/Flymob/Unity-Plugin/wiki#android)
+       * [iOS](https://github.com/Flymob/Unity-Plugin/wiki#ios)
 * [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
 
 Getting started
@@ -122,6 +123,10 @@ This is play services 7095000 bug. We use this version to support as many device
 
 Anyway you can use other version, download and replace google-play-services.jar (don't forget to update com.google.android.gms.version in AndroidManifestTemplate.xml).
 ***
+
+### iOS
+
+Follow steps described in [Getting started iOS guide](https://github.com/Flymob/iOS-SDK/wiki#getting-started) for generated Xcode project. Note that FlyMob iOS SDK requires iOS 8+. 
 
 Interstitial
 =====
