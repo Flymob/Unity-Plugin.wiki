@@ -18,6 +18,8 @@ Get latest plugin and add it to your project. (Just click on FlyMobSdkUnity_vers
 You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device (android).
 
 ### Android
+
+All should work from the box.
 ***
 Log error: **The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.**
 
