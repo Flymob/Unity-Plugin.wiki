@@ -101,4 +101,7 @@ You should follow the following steps:
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
 
-See our **FlyMobTestScene**. 
+See our **FlyMobInterstitialTestScene**. 
+
+Rewarded Video
+=====
