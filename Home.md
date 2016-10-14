@@ -4,6 +4,8 @@
        * [Android](https://github.com/Flymob/Unity-Plugin/wiki#android)
        * [iOS](https://github.com/Flymob/Unity-Plugin/wiki#ios)
 * [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
+* [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#rewarded-video)
+
 
 Getting started
 =====
@@ -58,7 +60,7 @@ flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*605778 for example*/)
 ```
 3.Add listener to your FlyMobInterstitial (you can add more than one listener if it is necessary):
 ```java
-public class FlyMobMenu : MonoBehaviour, IFlyMobInterstitialListener{
+public class FlyMobInterstitialMenu : MonoBehaviour, IFlyMobInterstitialListener{
     public int zoneId = 605778;
     private FlyMobInterstitial flyMobInterstitial;
  
@@ -105,3 +107,66 @@ See our **FlyMobInterstitialTestScene**.
 
 Rewarded Video
 =====
+1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
+To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
+
+Declare a FlyMobRewardedVideo instance variable:
+```java
+FlyMobRewardedVideo flyMobRewardedVideo;
+```
+2.In your Start method instantiate the FlyMobRewardedVideo:
+```java
+flyMobRewardedVideo = new FlyMobRewardedVideo (YOUR_ZONE_ID/*759265 for example*/);
+```
+3.Add listener to your FlyMobRewardedVideo (you can add more than one listener if it is necessary):
+```java
+public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListener{
+    public int zoneId = 759265;
+
+    private FlyMobRewardedVideo flyMobRewardedVideo;
+
+    // Use this for initialization
+    void Start(){
+        flyMobRewardedVideo = new FlyMobRewardedVideo (zoneId);
+        flyMobRewardedVideo.AddListener (this);
+    }
+
+    public void Loaded(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Loaded");
+    }
+
+    public void Failed(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Failed");
+    }
+
+    public void Shown(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Shown");
+    }
+
+    public void Closed(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Closed");
+    }
+
+    public void Started(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Started");
+    }
+
+    public void Completed(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Completed");
+        //reward user here
+    }
+
+    public void Expired(FlyMobRewardedVideo rewardedVideo){
+        Debug.Log ("Expired");
+    }
+}
+```
+4.Now you can display your ad.
+Use **load()** to load add. And **show()** for showing it.
+You should follow the following steps:
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive Expired event in your listener.
+* You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
+* Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
+* You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
+
+See our **FlyMobRewardedVideoTestScene**. 
