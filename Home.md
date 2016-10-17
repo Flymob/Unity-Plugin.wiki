@@ -4,6 +4,7 @@
        * [Android](https://github.com/Flymob/Unity-Plugin/wiki#android)
        * [iOS](https://github.com/Flymob/Unity-Plugin/wiki#ios)
 * [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
+    * [C#](https://github.com/Flymob/Unity-Plugin/wiki#integration)
 * [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#rewarded-video)
 
 
@@ -47,6 +48,7 @@ Anyway you can use other version, download and replace google-play-services.jar 
 
 Interstitial
 =====
+#### C#
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
@@ -105,8 +107,11 @@ You should follow the following steps:
 
 See our **FlyMobInterstitialTestScene**. 
 
+#### JavaScript
+
 Rewarded Video
 =====
+#### C#
 1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
@@ -171,3 +176,5 @@ You should follow the following steps:
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
 
 See our **FlyMobRewardedVideoTestScene**. 
+
+#### JavaScript
