@@ -75,35 +75,35 @@ public class FlyMobInterstitialMenu : MonoBehaviour, IFlyMobInterstitialListener
         flyMobInterstitial.AddListener (this);
     }
  
-    public void Loaded(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialLoaded(){
         Debug.Log ("Loaded");
     }
  
-    public void Failed(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialFailed(){
         Debug.Log ("Failed");
     }
  
-    public void Shown(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialShown(){
         Debug.Log ("Shown");
     }
  
-    public void Clicked(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialClicked(){
         Debug.Log ("Clicked");
     }
  
-    public void Closed(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialClosed(){
         Debug.Log ("Closed");
     }
  
-    public void Expired(FlyMobInterstitial interstitial){
+    public void FlyMobInterstitialExpired(){
         Debug.Log ("Expired");
     }
 }
 ```
 4.Now you can display your ad.
-Use **load()** to load add. And **show()** for showing it.
+Use **Load()** to load add. And **Show()** for showing it.
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive Expired event in your listener.
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
@@ -139,41 +139,41 @@ public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListen
         flyMobRewardedVideo.AddListener (this);
     }
 
-    public void Loaded(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoLoaded(){
         Debug.Log ("Loaded");
     }
 
-    public void Failed(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoFailed(){
         Debug.Log ("Failed");
     }
 
-    public void Shown(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoShown(){
         Debug.Log ("Shown");
     }
 
-    public void Closed(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoClosed(){
         Debug.Log ("Closed");
     }
 
-    public void Started(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoStarted(){
         Debug.Log ("Started");
     }
 
-    public void Completed(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoCompleted(){
         Debug.Log ("Completed");
         //reward user here
     }
 
-    public void Expired(FlyMobRewardedVideo rewardedVideo){
+    public void FlyMobRewardedVideoExpired(){
         Debug.Log ("Expired");
     }
 }
 ```
 4.Now you can display your ad.
-Use **load()** to load add. And **show()** for showing it. 
-Reward user in **Completed** method of listener;
+Use **Load()** to load add. And **Show()** for showing it. 
+Reward user in **FlyMobRewardedVideoCompleted** method of listener;
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive Expired event in your listener.
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
 * You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
