@@ -48,7 +48,7 @@ Anyway you can use other version, download and replace google-play-services.jar 
 
 Interstitial
 =====
-#### C##
+#### C&#35
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
@@ -111,7 +111,7 @@ See our **FlyMobInterstitialTestScene**.
 
 Rewarded Video
 =====
-#### C##
+#### C&#35
 1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
