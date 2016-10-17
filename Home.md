@@ -103,7 +103,7 @@ public class FlyMobInterstitialMenu : MonoBehaviour, IFlyMobInterstitialListener
 4.Now you can display your ad.
 Use **Load()** to load add. And **Show()** for showing it.
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
+* When you receive **FlyMobInterstitialLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
@@ -163,7 +163,7 @@ class FlyMobInterstitialJSExample extends ScriptableObject implements IFlyMobInt
 4.Now you can display your ad.
 Use **Load()** to load add. And **Show()** for showing it.
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
+* When you receive **FlyMobInterstitialLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
@@ -231,7 +231,7 @@ public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListen
 Use **Load()** to load add. And **Show()** for showing it. 
 Reward user in **FlyMobRewardedVideoCompleted** method of listener;
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
+* When you receive **FlyMobRewardedVideoLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
 * You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
@@ -297,7 +297,7 @@ class FlyMobRewardedVideoJSExample extends ScriptableObject implements IFlyMobRe
 Use **Load()** to load add. And **Show()** for showing it. 
 Reward user in **FlyMobRewardedVideoCompleted** method of listener;
 You should follow the following steps:
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
+* When you receive **FlyMobRewardedVideoLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
 * You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
