@@ -4,8 +4,11 @@
        * [Android](https://github.com/Flymob/Unity-Plugin/wiki#android)
        * [iOS](https://github.com/Flymob/Unity-Plugin/wiki#ios)
 * [Interstitial](https://github.com/Flymob/Unity-Plugin/wiki#interstitial)
-    * [C#](https://github.com/Flymob/Unity-Plugin/wiki#integration)
-* [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#rewarded-video)
+    * [C#](https://github.com/Flymob/Unity-Plugin/wiki#c)
+    * [JavaScript](https://github.com/Flymob/Unity-Plugin/wiki#c)
+* [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#javascript)
+    * [C#](https://github.com/Flymob/Unity-Plugin/wiki#c-1)
+    * [JavaScript](https://github.com/Flymob/Unity-Plugin/wiki#javascript-1
 
 
 Getting started
