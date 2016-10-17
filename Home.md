@@ -111,6 +111,64 @@ You should follow the following steps:
 See our **FlyMobInterstitialTestScene**. 
 
 #### JavaScript
+1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
+To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
+
+Declare a FlyMobInterstitial instance variable:
+```javascript
+var flyMobInterstitial : FlyMobInterstitial;
+```
+2.In your Start method instantiate the FlyMobInterstitial:
+```javascript
+flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*605778 for example*/);
+```
+3.Add listener to your FlyMobInterstitial:
+```javascript
+class FlyMobInterstitialJSExample extends ScriptableObject implements IFlyMobInterstitialListener{
+    var zoneId:int = 605778;
+    var flyMobInterstitial : FlyMobInterstitial;
+
+    function Start () {
+        flyMobInterstitial = new FlyMobInterstitial (zoneId);
+        flyMobInterstitial.AddListener(this);
+        flyMobInterstitial.Load();
+    }
+
+    function FlyMobInterstitialLoaded() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+    function FlyMobInterstitialFailed() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+    function FlyMobInterstitialShown() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+    function FlyMobInterstitialClicked() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+    function FlyMobInterstitialClosed() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+    function FlyMobInterstitialExpired() {
+        Debug.Log("FlyMobInterstitialLoaded");
+    }
+
+}
+```
+4.Now you can display your ad.
+Use **Load()** to load add. And **Show()** for showing it.
+You should follow the following steps:
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobInterstitialExpired event in your listener.
+* You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
+* Don't forget to call **OnDestroy()** on the interstitial, if it is no longer needed.
+* You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
+
+See **FlyMobInterstitialJSExample**. 
 
 Rewarded Video
 =====
