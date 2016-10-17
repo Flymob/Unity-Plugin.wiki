@@ -8,7 +8,7 @@
     * [JavaScript](https://github.com/Flymob/Unity-Plugin/wiki#c)
 * [Rewarded Video](https://github.com/Flymob/Unity-Plugin/wiki#javascript)
     * [C#](https://github.com/Flymob/Unity-Plugin/wiki#c-1)
-    * [JavaScript](https://github.com/Flymob/Unity-Plugin/wiki#javascript-1
+    * [JavaScript](https://github.com/Flymob/Unity-Plugin/wiki#javascript-1)
 
 
 Getting started
