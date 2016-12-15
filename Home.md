@@ -120,12 +120,12 @@ var flyMobInterstitial : FlyMobInterstitial;
 ```
 2.In your Start method instantiate the FlyMobInterstitial:
 ```javascript
-flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*605778 for example*/);
+flyMobInterstitial = new FlyMobInterstitial (YOUR_ZONE_ID/*934102 for example*/);
 ```
 3.Add listener to your FlyMobInterstitial:
 ```javascript
 class FlyMobInterstitialJSExample extends ScriptableObject implements IFlyMobInterstitialListener{
-    var zoneId:int = 605778;
+    var zoneId:int = 934102;
     var flyMobInterstitial : FlyMobInterstitial;
 
     function Start () {
