@@ -173,133 +173,94 @@ See **FlyMobInterstitialJSExample**.
 Rewarded Video
 =====
 #### C♯
-1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
+1.The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
-Declare a FlyMobRewardedVideo instance variable:
+You should call **FlyMobRewardedVideo.Initialize** to initialize rewarded video.
 ```java
-FlyMobRewardedVideo flyMobRewardedVideo;
+FlyMobRewardedVideo.Initialize(YOUR_ZONE_ID/*759265 for example*/);
 ```
-2.In your Start method instantiate the FlyMobRewardedVideo:
-```java
-flyMobRewardedVideo = new FlyMobRewardedVideo (YOUR_ZONE_ID/*759265 for example*/);
-```
-3.Add listener to your FlyMobRewardedVideo (you can add more than one listener if it is necessary):
+2.Set listener for FlyMobRewardedVideo:
 ```java
 public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListener{
-    public int zoneId = 759265;
+	public int zoneId = 759265;
+	public void FlyMobRewardedVideoLoaded(){
+		Debug.Log ("Loaded");
+	}
 
-    private FlyMobRewardedVideo flyMobRewardedVideo;
+	public void FlyMobRewardedVideoShown(){
+		Debug.Log ("Shown");
+	}
 
-    // Use this for initialization
-    void Start(){
-        flyMobRewardedVideo = new FlyMobRewardedVideo (zoneId);
-        flyMobRewardedVideo.AddListener (this);
-    }
+	public void FlyMobRewardedVideoClosed(){
+		Debug.Log ("Closed");
+	}
 
-    public void FlyMobRewardedVideoLoaded(){
-        Debug.Log ("Loaded");
-    }
+	public void FlyMobRewardedVideoStarted(){
+		Debug.Log ("Started");
+	}
 
-    public void FlyMobRewardedVideoFailed(){
-        Debug.Log ("Failed");
-    }
-
-    public void FlyMobRewardedVideoShown(){
-        Debug.Log ("Shown");
-    }
-
-    public void FlyMobRewardedVideoClosed(){
-        Debug.Log ("Closed");
-    }
-
-    public void FlyMobRewardedVideoStarted(){
-        Debug.Log ("Started");
-    }
-
-    public void FlyMobRewardedVideoCompleted(){
-        Debug.Log ("Completed");
-        //reward user here
-    }
-
-    public void FlyMobRewardedVideoExpired(){
-        Debug.Log ("Expired");
-    }
+	public void FlyMobRewardedVideoCompleted(){
+		Debug.Log ("Completed");
+		//reward user here
+	}
 }
 ```
-4.Now you can display your ad.
-Use **Load()** to load add. And **Show()** for showing it. 
-Reward user in **FlyMobRewardedVideoCompleted** method of listener;
-You should follow the following steps:
-* When you receive **FlyMobRewardedVideoLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
-* You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
-* Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
+* Use Show() for showing ad.
+* You can check if rewarded video is loaded by **FlyMobRewardedVideo.IsLoaded()**.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
 
 See our **FlyMobRewardedVideoTestScene**. 
 
 #### JavaScript
-
-1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
+1.The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
 
-Declare a FlyMobRewardedVideo instance variable:
-```javascript
-var flyMobRewardedVideo : FlyMobRewardedVideo;
+You should call **FlyMobRewardedVideo.Initialize** to initialize rewarded video.
+```java
+FlyMobRewardedVideo.Initialize(YOUR_ZONE_ID/*759265 for example*/);
 ```
-2.In your Start method instantiate the FlyMobRewardedVideo:
+2.Set listener for FlyMobRewardedVideo:
+```java
+1.The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos.
+To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
+
+You should call **FlyMobRewardedVideo.Initialize** to initialize rewarded video.
 ```javascript
-flyMobRewardedVideo = new FlyMobRewardedVideo (YOUR_ZONE_ID/*759265 for example*/);
+FlyMobRewardedVideo.Initialize(YOUR_ZONE_ID/*759265 for example*/);
 ```
-3.Add listener to your FlyMobRewardedVideo:
+2.Set listener for FlyMobRewardedVideo:
 ```javascript
-class FlyMobRewardedVideoJSExample extends ScriptableObject implements IFlyMobRewardedVideoListener{
-    var zoneId:int = 759265;
-    var flyMobRewardedVideo : FlyMobRewardedVideo;
+public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListener{
+	public int zoneId = 759265;
+	public void FlyMobRewardedVideoLoaded(){
+		Debug.Log ("Loaded");
+	}
 
-    function Start () {
-        flyMobRewardedVideo = new FlyMobRewardedVideo (zoneId);
-        flyMobRewardedVideo.AddListener(this);
-        flyMobRewardedVideo.Load();
-    }
+	public void FlyMobRewardedVideoShown(){
+		Debug.Log ("Shown");
+	}
 
-    function FlyMobRewardedVideoLoaded() {
-        Debug.Log("FlyMobRewardedVideoLoaded");
-    }
+	public void FlyMobRewardedVideoClosed(){
+		Debug.Log ("Closed");
+	}
 
-    function FlyMobRewardedVideoFailed() {
-        Debug.Log("FlyMobRewardedVideoFailed");
-    }
+	public void FlyMobRewardedVideoStarted(){
+		Debug.Log ("Started");
+	}
 
-    function FlyMobRewardedVideoShown() {
-        Debug.Log("FlyMobRewardedVideoShown");
-    }
-
-    function FlyMobRewardedVideoClosed() {
-        Debug.Log("FlyMobRewardedVideoClosed");
-    }
-
-    function FlyMobRewardedVideoStarted() {
-        Debug.Log("FlyMobRewardedVideoStarted");
-    }
-
-    function FlyMobRewardedVideoCompleted() {
-        Debug.Log("FlyMobRewardedVideoCompleted");
-        //reward user here
-    }
-
-    function FlyMobRewardedVideoExpired () {
-        Debug.Log("FlyMobRewardedVideoExpired");
-    }
+	public void FlyMobRewardedVideoCompleted(){
+		Debug.Log ("Completed");
+		//reward user here
+	}
 }
 ```
-4.Now you can display your ad.
-Use **Load()** to load add. And **Show()** for showing it. 
-Reward user in **FlyMobRewardedVideoCompleted** method of listener;
-You should follow the following steps:
-* When you receive **FlyMobRewardedVideoLoaded** in your listener, you can display your ad. Also you can check if your ad is loaded by IsLoaded(). If the ad was loaded, but expired by time, you'll receive FlyMobRewardedVideoExpired event in your listener.
-* You can add logic to the other RewardedVideo lifecycle methods to handle what should happen when your user interacts with the ad.
-* Don't forget to call **OnDestroy()** on the RewardedVideo, if it is no longer needed.
+* Use Show() for showing ad.
+* You can check if rewarded video is loaded by **FlyMobRewardedVideo.IsLoaded()**.
+* You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
+```
+* Use Show() for showing ad.
+* You can check if rewarded video is loaded by **FlyMobRewardedVideo.IsLoaded()**.
 * You can enable writing logs by FlyMob.SetDebugMode(true). By default it is switched off.
 
 See **FlyMobRewardedVideoJSExample**. 
