@@ -231,26 +231,33 @@ FlyMobRewardedVideo.Initialize(YOUR_ZONE_ID/*759265 for example*/);
 ```
 2.Set listener for FlyMobRewardedVideo:
 ```javascript
-public class FlyMobRewardedVideoMenu : MonoBehaviour, IFlyMobRewardedVideoListener{
-	public int zoneId = 759265;
-	public void FlyMobRewardedVideoLoaded(){
-		Debug.Log ("Loaded");
+class FlyMobRewardedVideoJSExample extends ScriptableObject implements IFlyMobRewardedVideoListener{
+	var zoneId:int = 759265;
+	var flyMobRewardedVideo : FlyMobRewardedVideo;
+
+	function Start () {
+		FlyMobRewardedVideo.Initialize(zoneId);
+		flyMobRewardedVideo.SetListener(this);
 	}
 
-	public void FlyMobRewardedVideoShown(){
-		Debug.Log ("Shown");
+	function FlyMobRewardedVideoLoaded() {
+		Debug.Log("FlyMobRewardedVideoLoaded");
 	}
 
-	public void FlyMobRewardedVideoClosed(){
-		Debug.Log ("Closed");
+	function FlyMobRewardedVideoShown() {
+		Debug.Log("FlyMobRewardedVideoShown");
 	}
 
-	public void FlyMobRewardedVideoStarted(){
-		Debug.Log ("Started");
+	function FlyMobRewardedVideoClosed() {
+		Debug.Log("FlyMobRewardedVideoClosed");
 	}
 
-	public void FlyMobRewardedVideoCompleted(){
-		Debug.Log ("Completed");
+	function FlyMobRewardedVideoStarted() {
+		Debug.Log("FlyMobRewardedVideoStarted");
+	}
+
+	function FlyMobRewardedVideoCompleted() {
+		Debug.Log("FlyMobRewardedVideoCompleted");
 		//reward user here
 	}
 }
