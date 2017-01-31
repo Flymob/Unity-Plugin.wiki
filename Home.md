@@ -26,6 +26,8 @@ You can enable detailed logs by setting **FlyMob.SetDebugMode(true)**, or creati
 ### Android
 
 All should work from the box.
+
+Out plugin uses only AdMob part of play services (play-services-ads-8.4.0, play-services-basement-8.4.0).
 ***
 Log error: **The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.**
 
