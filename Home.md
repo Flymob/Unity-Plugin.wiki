@@ -29,7 +29,7 @@ All should work from the box.
 ***
 Log error: **The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.**
 
-<i>You can safely ignore this message. Your app will still fetch and serve banner ads.</i>
+<i>You can safely ignore this message. Your app will still fetch and serve ads.</i>
 ***
 
 ### iOS
