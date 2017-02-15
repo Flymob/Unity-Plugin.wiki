@@ -108,6 +108,10 @@ You should follow the following steps:
 
 See our **FlyMobInterstitialTestScene**. 
 
+***
+We also have FlyMobInterstitialStaticAdapter, see how to use it in **FlyMobInterstitialStaticAdapterTestScene**.
+***
+
 #### JavaScript
 1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
 To ensure a smooth experience, you **should pre-fetch** the content as soon **as possible**, then display it if the fetch was successful.
